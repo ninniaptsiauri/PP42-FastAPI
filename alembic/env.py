@@ -5,7 +5,8 @@ from sqlalchemy import pool
 
 from alembic import context
 from core import Base
-from models import User, Product, Order
+from models import User, Product, Order, RevokedToken
+import alembic_postgresql_enum
 
 # this is the Alembic Config object, which provides
 # access to the values within the .ini file in use.

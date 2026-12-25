@@ -1,1 +1,2 @@
 from .user_repo import UserRepository
+from .revoked_tokens_repo import RevokedTokenRepository
